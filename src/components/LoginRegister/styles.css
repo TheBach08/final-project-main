@@ -1,0 +1,13 @@
+.login-register-container {
+  max-width: 960px;
+}
+
+.login-register-card {
+  height: 100%;
+}
+
+.login-register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}

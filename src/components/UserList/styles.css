@@ -1,0 +1,11 @@
+.user-list-header {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.user-list-avatar {
+  margin-right: 12px;
+  width: 34px;
+  height: 34px;
+  font-size: 0.875rem;
+}

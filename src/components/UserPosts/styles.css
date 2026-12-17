@@ -1,0 +1,17 @@
+.user-posts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.user-post-card {
+  max-width: 780px;
+}
+
+.user-post-content {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
